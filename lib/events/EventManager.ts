@@ -35,7 +35,7 @@ export class EventManager {
   private currentDay: number = 1;
   
   constructor() {
-    this.client = new DeepSeekClient(process.env.NEXT_PUBLIC_DEEPSEEK_API_KEY || 'sk-88d05991389d45fbaee750ee9724a38c');
+    this.client = new DeepSeekClient(process.env.NEXT_PUBLIC_DEEPSEEK_API_KEY || '');
   }
   
   async generateDailyEvent(day: number, context?: any): Promise<GameEvent | null> {
