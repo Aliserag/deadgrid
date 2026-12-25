@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { DeepSeekClient } from '@/lib/ai/DeepSeekClient';
 
-const DEEPSEEK_API_KEY = process.env.DEEPSEEK_API_KEY || 'sk-88d05991389d45fbaee750ee9724a38c';
+const DEEPSEEK_API_KEY = process.env.DEEPSEEK_API_KEY || '';
 
 export async function POST(request: NextRequest) {
   try {
